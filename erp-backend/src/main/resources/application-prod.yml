@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    url: ${DB_URL}           # variable de entorno obligatoria en producción
+    username: ${DB_USER}
+    password: ${DB_PASS}
+  jpa:
+    show-sql: false
+
+jwt:
+  secret: ${JWT_SECRET}     # mínimo 512 bits en producción
+
+logging:
+  level:
+    com.erp: INFO
+    org.hibernate.SQL: WARN

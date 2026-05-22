@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5433/erp_db
+    username: erp_user
+    password: erp_pass
+  jpa:
+    show-sql: true
+
+# Secreto solo para entorno de desarrollo local — NUNCA usar en producción
+jwt:
+  secret: dev-only-secret-minimo-64-caracteres-para-hmac-sha256-no-usar-en-prod
+
+logging:
+  level:
+    com.erp: DEBUG
+    org.hibernate.SQL: DEBUG
+    org.hibernate.orm.jdbc.bind: TRACE  # muestra parámetros de los queries
